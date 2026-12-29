@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "andnima-web",
+  "main": "may-chu/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./out", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
+  // Giữ lại các biến và khóa đã nhập trên trang quản trị Cloudflare
+  "keep_vars": true
+}
