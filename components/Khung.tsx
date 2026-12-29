@@ -1,5 +1,5 @@
 "use client";
-import Link from "./Lien";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { chiDuong, lienHe } from "@/lib/data";

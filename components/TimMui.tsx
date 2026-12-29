@@ -1,5 +1,5 @@
 "use client";
-import Link from "./Lien";
+import Link from "next/link";
 import { useState } from "react";
 import { muiCham } from "@/lib/data";
 

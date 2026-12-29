@@ -1,5 +1,5 @@
 "use client";
-import Link from "./Lien";
+import Link from "next/link";
 import { useState } from "react";
 import { anh, giam, lienHe, tien } from "@/lib/data";
 import { chiTiet, useGio } from "./Gio";

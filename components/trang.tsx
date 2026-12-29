@@ -1,4 +1,4 @@
-import Link from "./Lien";
+import Link from "next/link";
 import { anh, lienHe, muiCham, sanPham, type SanPham, giam, chiDuong } from "@/lib/data";
 import { Gia } from "./Gia";
 import { DanhSachBai } from "./BaiViet";
