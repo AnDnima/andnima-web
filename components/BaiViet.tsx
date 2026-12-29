@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "./Lien";
 import { baiViet, type BaiViet } from "@/lib/bai-viet";
 import { anh } from "@/lib/data";
 

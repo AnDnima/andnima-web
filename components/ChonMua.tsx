@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "./Lien";
 import { useEffect, useState } from "react";
 import { type SanPham } from "@/lib/data";
 import { Gia } from "./Gia";
